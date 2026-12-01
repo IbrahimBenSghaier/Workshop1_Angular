@@ -64,7 +64,9 @@ h2 {
 }
 
 .conference-card.selected {
-  border-color: #1e4f8f;
+  border-color: #7fb0e6;
+  box-shadow: 0 6px 16px rgba(30, 79, 143, 0.18);
+  transform: translateY(-4px);
 }
 
 .conference-card h3 {

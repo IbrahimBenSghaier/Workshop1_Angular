@@ -43,17 +43,13 @@
           </article>
         }
       </div>
-
-      @if (selectedConference) {
-        <app-conference-details
-          [conference]="selectedConference"
-          (inscription)="inscrire($event)"
-          [msgPere]="MSG1"
-          (msgFils)="ShowData($event)"
-        ></app-conference-details>
-      }
     } @else {
       <p>Aucune conférence n'est enregistrée pour le moment.</p>
     }
   </div>
 </section>
+
+<app-conference-details
+  [conference]="selectedConference"
+  (inscription)="inscrire($event)"
+></app-conference-details>
