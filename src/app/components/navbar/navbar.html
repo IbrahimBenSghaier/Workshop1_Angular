@@ -1,6 +1,11 @@
 <nav class="navbar">
   @for (item of links; track item.name) {
-    <a [class.active]="$first">{{ item.name }}</a>
+    <a
+      [routerLink]="item.path"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      >{{ item.name }}</a
+    >
     @if (item.name == 'Conférences') {
       <span>{{ length }}</span>
     }
