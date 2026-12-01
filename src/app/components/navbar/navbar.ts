@@ -8,7 +8,7 @@ import { Confservice } from '../../Services/confservice';
   styleUrl: './navbar.css',
 })
 export class Navbar {
-  protected confService = inject(Confservice);
+  private confService = inject(Confservice);
 
   links = [
     { name: 'Accueil' },
@@ -18,4 +18,8 @@ export class Navbar {
     { name: 'Notifications' },
     { name: 'Admin' },
   ];
+
+  get length(): number {
+    return this.confService.getConferences().length;
+  }
 }

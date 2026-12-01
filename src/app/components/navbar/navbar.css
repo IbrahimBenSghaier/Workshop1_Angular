@@ -21,17 +21,17 @@
 
 .navbar {
   flex-wrap: wrap;
+  align-items: center;
 }
 
-.navbar button {
-  border: none;
-  border-radius: 20px;
-  padding: 0.35rem 1rem;
-  background: #1d9b46;
+.navbar span {
+  margin-left: -0.4rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+  background: #d93025;
   color: #fff;
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   font-weight: bold;
-  cursor: pointer;
 }
 
 .navbar a.active,

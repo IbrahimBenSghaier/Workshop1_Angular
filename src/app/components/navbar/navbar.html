@@ -1,8 +1,8 @@
 <nav class="navbar">
   @for (item of links; track item.name) {
     <a [class.active]="$first">{{ item.name }}</a>
+    @if (item.name == 'Conférences') {
+      <span>{{ length }}</span>
+    }
   }
-  <button (click)="confService.afficher()">
-    {{ confService.visible() ? 'Masquer' : 'Afficher' }} les conférences
-  </button>
 </nav>

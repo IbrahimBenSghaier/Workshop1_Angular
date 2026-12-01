@@ -1,12 +1,10 @@
-import { Injectable, signal } from '@angular/core';
+import { Injectable } from '@angular/core';
 import { Conference } from '../Models/conference';
 
 @Injectable({
   providedIn: 'root',
 })
 export class Confservice {
-  visible = signal(false);
-
   conferences: Conference[] = [
     {
       id: 1,
@@ -46,9 +44,5 @@ export class Confservice {
     if (index !== -1) {
       this.conferences[index] = conference;
     }
-  }
-
-  afficher(): void {
-    this.visible.update((v) => !v);
   }
 }
