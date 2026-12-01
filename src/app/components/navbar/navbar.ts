@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Confservice } from '../../Services/confservice';
 
 @Component({
   selector: 'app-navbar',
@@ -7,6 +8,8 @@ import { Component } from '@angular/core';
   styleUrl: './navbar.css',
 })
 export class Navbar {
+  protected confService = inject(Confservice);
+
   links = [
     { name: 'Accueil' },
     { name: 'Profil' },

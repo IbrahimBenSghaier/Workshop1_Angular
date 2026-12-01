@@ -20,8 +20,8 @@
           @let places = conference.maxParticipants - conference.nbParticipants;
           <article
             class="conference-card"
-            [class.selected]="conference === selectedConference"
-            (click)="selectedConference = conference"
+            [class.selected]="conference.id === selectedId"
+            (click)="selectedId = conference.id"
           >
             <h3>{{ conference.title | uppercase }}</h3>
             <p>

@@ -2,4 +2,7 @@
   @for (item of links; track item.name) {
     <a [class.active]="$first">{{ item.name }}</a>
   }
+  <button (click)="confService.afficher()">
+    {{ confService.visible() ? 'Masquer' : 'Afficher' }} les conférences
+  </button>
 </nav>

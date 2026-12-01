@@ -19,6 +19,21 @@
   cursor: pointer;
 }
 
+.navbar {
+  flex-wrap: wrap;
+}
+
+.navbar button {
+  border: none;
+  border-radius: 20px;
+  padding: 0.35rem 1rem;
+  background: #1d9b46;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
 .navbar a.active,
 .navbar a:hover {
   background: #1e4f8f;

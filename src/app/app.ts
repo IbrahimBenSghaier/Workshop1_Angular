@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { Confservice } from './Services/confservice';
 import { RouterOutlet } from '@angular/router';
 import { Header } from './components/header/header';
 import { Navbar } from './components/navbar/navbar';
@@ -24,5 +25,6 @@ import { Footer } from './components/footer/footer';
   styleUrl: './app.css'
 })
 export class App {
+  protected confService = inject(Confservice);
   protected readonly title = signal('Workshop1');
 }
